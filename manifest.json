@@ -1,0 +1,22 @@
+{
+  "name": "断酒トラッカー",
+  "short_name": "断酒",
+  "description": "断酒の継続日数・回復効果・節約金額を記録するアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a1628",
+  "theme_color": "#0a1628",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
